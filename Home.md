@@ -1,0 +1,1 @@
+Source d'inspiration : https://github.com/eelars/dotfiles/tree/master/konsole
